@@ -1,0 +1,265 @@
+{
+ "parts": [
+  {
+   "n": 1,
+   "title": "",
+   "audio": "audio/part1.mp3",
+   "groups": [
+    {
+     "type": "mcq",
+     "from": 1,
+     "to": 4,
+     "head": "Questions 1–4",
+     "instr": [
+      "Choose the correct letters <strong>A, B or C</strong>."
+     ],
+     "items": [
+      {
+       "n": 1,
+       "q": "Currently, the man is studying",
+       "options": {
+        "A": "Business",
+        "B": "Education",
+        "C": "Maths"
+       }
+      },
+      {
+       "n": 2,
+       "q": "The man wants to study",
+       "options": {
+        "A": "Education",
+        "B": "Business",
+        "C": "Accounting"
+       }
+      },
+      {
+       "n": 3,
+       "q": "When are the Registration Packs available for first-year students?",
+       "options": {
+        "A": "November",
+        "B": "September",
+        "C": "December"
+       }
+      },
+      {
+       "n": 4,
+       "q": "To complete the registration process, the student has",
+       "options": {
+        "A": "One-month",
+        "B": "Two months",
+        "C": "Three months"
+       }
+      }
+     ]
+    },
+    {
+     "type": "html",
+     "from": 5,
+     "to": 7,
+     "head": "Questions 5–7",
+     "instr": [
+      "Complete the form below.",
+      "Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>REQUEST FOR INFORMATION</strong></p><div class=\"tablewrap\"><table class=\"qtable\"><tr><td>NAME</td><td>Richard Dreyfus</td></tr><tr><td>ADDRESS</td><td>Unit 12 [[5]] Avenue, Mermaid Beach,4554</td></tr><tr><td>TELEPHONE</td><td>[[6]]</td></tr><tr><td>EMAIL</td><td>dreyfus@[[7]]</td></tr></table></div>"
+    },
+    {
+     "type": "multi",
+     "from": 8,
+     "to": 10,
+     "head": "Questions 8–10",
+     "instr": [
+      "Choose <strong>THREE</strong> letters A-F"
+     ],
+     "prompt": "Which THREE ways to register are mentioned?",
+     "options": {
+      "A": "by email",
+      "B": "by mail",
+      "C": "by phone",
+      "D": "in person",
+      "E": "text message",
+      "F": "by facsimile"
+     }
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "",
+   "audio": "audio/part2.mp3",
+   "groups": [
+    {
+     "type": "box",
+     "from": 11,
+     "to": 15,
+     "head": "Questions 11–15",
+     "instr": [
+      "Which types of transport is true with the following features?",
+      "Choose <strong>FIVE</strong> answers from the box and write the correct letter, <strong>A - C</strong>, next to questions 11 - 15"
+     ],
+     "boxTitle": "Transportation",
+     "options": {
+      "A": "tube",
+      "B": "train",
+      "C": "bus"
+     },
+     "after": false,
+     "items": [
+      {
+       "n": 11,
+       "t": "cheapest"
+      },
+      {
+       "n": 12,
+       "t": "most convenient"
+      },
+      {
+       "n": 13,
+       "t": "most comfortable"
+      },
+      {
+       "n": 14,
+       "t": "fastest"
+      },
+      {
+       "n": 15,
+       "t": "most frequent service"
+      }
+     ]
+    },
+    {
+     "type": "select",
+     "from": 16,
+     "to": 20,
+     "head": "Questions 16–20",
+     "instr": [
+      "The map has seven gaps, <strong>A-G</strong>. Choose the correct gap for each place."
+     ],
+     "img": "img/transport-map.png",
+     "imgAlt": "Map with seven places marked A to G",
+     "letters": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "items": [
+      {
+       "n": 16,
+       "t": "bus stop"
+      },
+      {
+       "n": 17,
+       "t": "train station"
+      },
+      {
+       "n": 18,
+       "t": "tube entrance"
+      },
+      {
+       "n": 19,
+       "t": "transport ticket office"
+      },
+      {
+       "n": 20,
+       "t": "taxi rank"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "",
+   "audio": "audio/part3.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 21,
+     "to": 23,
+     "head": "Questions 21–23",
+     "instr": [
+      "Fill in the summary below with <strong>NO MORE THAN TWO WORDS OR A NUMBER</strong> for each space."
+     ],
+     "html": "<p class=\"n-title\"><strong>Selection Process for ‘Travel Documentary’</strong></p><ul><li>34 interviewed from [[21]] applicants nationally</li><li>13 chosen for a [[22]] training course in film-making</li><li>[[23]] finalists selected as competitors</li></ul>"
+    },
+    {
+     "type": "html",
+     "from": 24,
+     "to": 26,
+     "head": "Questions 24–26",
+     "instr": [],
+     "html": "<ul><li>produce a [[24]] every two weeks</li><li>no previous professional [[25]] experience allowed</li><li>make their own [[26]] and obtain approval</li></ul>"
+    },
+    {
+     "type": "mcq",
+     "from": 27,
+     "to": 30,
+     "head": "Questions 27–30",
+     "instr": [
+      "Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>."
+     ],
+     "items": [
+      {
+       "n": 27,
+       "q": "What did Sarah Price share about her feelings on the trip last year?",
+       "options": {
+        "A": "unforgettable memory",
+        "B": "pretty exhausting",
+        "C": "very exciting"
+       }
+      },
+      {
+       "n": 28,
+       "q": "What was Sarah Price’s worst experience during the trip?",
+       "options": {
+        "A": "She got lost in Mongolia.",
+        "B": "She was homesick",
+        "C": "She got sick in a remote place."
+       }
+      },
+      {
+       "n": 29,
+       "q": "In which of the following areas does Ray expect to have most difficulty?",
+       "options": {
+        "A": "loneliness",
+        "B": "time pressure",
+        "C": "organisation skills"
+       }
+      },
+      {
+       "n": 30,
+       "q": "In what month does the journey begin?",
+       "options": {
+        "A": "February",
+        "B": "March",
+        "C": "April"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "",
+   "audio": "audio/part4.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 31,
+     "to": 40,
+     "head": "Questions 31–40",
+     "instr": [
+      "Complete the table below.",
+      "Write <strong>NO MORE THAN TWO WORDS</strong> for each answer."
+     ],
+     "html": "<div class=\"tablewrap\"><table class=\"qtable\"><tr><th>The Mangrove Regeneration Project</th></tr><tr><td>Background:<br>Mangrove forests:<br>• protect coastal areas from [[31]] by the sea<br>• are an important habitat for wildlife</td></tr><tr><td>Problems:<br>• mangroves had been used by farmers as [[32]]<br>• mangroves were poisoned by the use of [[33]]<br>• local people used the mangroves as a place to put their [[34]]</td></tr><tr><td>Actions taken to protect the mangroves:<br>• a barrier which was made of [[35]] was constructed - but it failed<br>• new mangroves had to be grown from seed<br>• the seeds of the [[36]] mangrove were used</td></tr><tr><td>First set of seedlings:<br>• kept in small pots in a [[37]]<br>• watered with [[38]] water<br>• planted out on south side of a small island<br>• at risk from the large [[39]] population</td></tr><tr><td>Second set of seedlings:<br>• planted in the seabed near established mangrove roots<br>• the young plants were destroyed in a [[40]]</td></tr><tr><td>Results:<br>The first set of seedlings was successful.</td></tr></table></div>"
+    }
+   ]
+  }
+ ]
+}
